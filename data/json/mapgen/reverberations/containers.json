@@ -13,19 +13,19 @@
     "object": {
       "fill_ter": "t_dirt",
       "rows": [
-        "2   1   1  21           ",
+        "1   1   1  11           ",
         "                        ",
-        "       2                ",
+        "       1                ",
         "                        ",
-        "1           2           ",
-        "     2                  ",
+        "1           1           ",
+        "     1                  ",
         "                        ",
-        "            2           ",
+        "            1           ",
         "                        ",
-        "   2   2                ",
+        "   1   1                ",
         "1   1   1   1           ",
         "1                       ",
-        "2   2    2  1           ",
+        "1   1    1  1           ",
         "                        ",
         "                        ",
         "                        ",
@@ -39,11 +39,12 @@
         "                        "
       ],
       "nested": {
-        "1": { "chunks": [ [ "shipping_container_reverberation", 20 ], [ "null", 80 ] ] },
-        "2": { "chunks": [ [ "shipping_container_reverberation_rotate", 20 ], [ "null", 80 ] ] }
+        "1": {
+          "chunks": [ [ "shipping_container_reverberation", 20 ], [ "shipping_container_reverberation_rotate", 20 ], [ "null", 80 ] ]
+        }
       },
       "flags": [ "ALLOW_TERRAIN_UNDER_OTHER_DATA" ],
-      "terrain": { " ": [ [ "t_dirt", 60 ], [ "t_water_murky", 40 ], [ "t_open_air_glowing", 2 ] ] }
+      "terrain": { " ": [ [ "t_dirt", 60 ], [ "t_water_murky", 40 ], [ "t_open_air_glowing", 1 ] ] }
     }
   },
   {
