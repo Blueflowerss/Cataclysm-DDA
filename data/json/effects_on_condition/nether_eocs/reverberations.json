@@ -217,6 +217,7 @@
     "condition": { "and": [ { "test_eoc": "EOC_PORTAL_STORM_CONDITION_FLAG_DIMENSIONAL_ANCHOR" }, { "not": "u_driving" } ] },
     "effect": [
       { "u_add_effect": "blind", "duration": 0 },
+      { "u_location_variable": { "u_val": "container_reverberation_return" } },
       { "u_travel_to_dimension": "containers", "npc_travel_radius": 0, "npc_travel_filter": "none" },
       {
         "u_location_variable": { "context_val": "nearest_floor" },
@@ -253,20 +254,7 @@
         "fail_message": "Nothing seems to change.",
         "success_message": "Your surroundings warp and fold into the recesses of the world you know."
       },
-      {
-        "u_location_variable": { "context_val": "nearest_depot_floor" },
-        "target_params": { "om_terrain": "container_yard_inland", "om_terrain_match_type": "PREFIX", "z": 0, "min_distance": 0 },
-        "terrain": "t_pavement",
-        "target_max_radius": 60,
-        "min_radius": 0,
-        "max_radius": 0
-      },
-      { "u_location_variable": { "context_val": "ground" }, "z_override": true, "z_adjust": 0 },
-      {
-        "if": { "math": [ "has_var(_nearest_depot_floor)" ] },
-        "then": { "u_teleport": { "context_val": "nearest_depot_floor" }, "fail_message": "", "success_message": "" },
-        "else": { "u_teleport": { "context_val": "ground" }, "fail_message": "", "success_message": "" }
-      },
+      { "u_teleport": { "u_val": "container_reverberation_return" }, "fail_message": "", "success_message": "" },
       { "clear_dimension": "containers" },
       { "u_message": "You're back.", "popup": true, "popup_w_interrupt_query": true },
       { "run_eocs": "EOC_DIMENSION_TELE_SICKNESS" }
