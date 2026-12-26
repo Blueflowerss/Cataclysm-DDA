@@ -263,8 +263,8 @@
       },
       { "u_location_variable": { "context_val": "ground" }, "z_override": true, "z_adjust": 0 },
       {
-        "if": { "math": [ "has_var(_nearest_radio_tower_floor)" ] },
-        "then": { "u_teleport": { "context_val": "nearest_radio_tower_floor" }, "fail_message": "", "success_message": "" },
+        "if": { "math": [ "has_var(_nearest_depot_floor)" ] },
+        "then": { "u_teleport": { "context_val": "nearest_depot_floor" }, "fail_message": "", "success_message": "" },
         "else": { "u_teleport": { "context_val": "ground" }, "fail_message": "", "success_message": "" }
       },
       { "clear_dimension": "containers" },
