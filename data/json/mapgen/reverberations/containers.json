@@ -44,7 +44,7 @@
         }
       },
       "flags": [ "ALLOW_TERRAIN_UNDER_OTHER_DATA" ],
-      "terrain": { " ": [ [ "t_dirt", 60 ], [ "t_water_murky", 40 ], [ "t_open_air_glowing", 1 ] ] }
+      "terrain": { " ": [ [ "t_dirt", 60 ], [ "t_metal_floor", 40 ], [ "t_open_air_glowing", 1 ] ] }
     }
   },
   {

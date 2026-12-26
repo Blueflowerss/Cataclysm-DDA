@@ -11,6 +11,17 @@
     "weather_white_list": [ "rainstorm_reverberation" ]
   },
   {
+    "type": "weather_generator",
+    "id": "reverberation_clear_dark_weather",
+    "base_temperature": 4.5,
+    "base_humidity": 70.0,
+    "base_pressure": 1015.0,
+    "base_wind": 4.0,
+    "base_wind_distrib_peaks": 80,
+    "base_wind_season_variation": 0,
+    "weather_white_list": [ "clear_dark_reverberation" ]
+  },
+  {
     "type": "region_settings",
     "id": "radiosphere",
     "rivers": null,
@@ -200,7 +211,7 @@
     "forest_composition": "no_forests",
     "map_extras": "no_map_extras",
     "terrain_furniture": "default",
-    "weather": "reverberation_rainy_weather",
+    "weather": "reverberation_clear_dark_weather",
     "npc_spawntime": 0,
     "place_roads": false,
     "place_specials": true,
